@@ -1,0 +1,14 @@
+# Binaries for programs and plugins
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Architecture specific binaries
+start-tech-backend
+
+# Environment variables containing credentials
+.env
+*.env
