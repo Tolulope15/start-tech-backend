@@ -5,8 +5,8 @@ FROM golang:1.21-alpine AS builder
 WORKDIR /app
 
 # Copy go mod and sum files to download dependencies
-COPY go.mod go.sum ./
-RUN go mod download
+COPY go.mod go.sum* ./
+RUN if [ -f go.sum ]; then go mod download; fi 
 
 # Copy the rest of the application source code
 COPY . .
